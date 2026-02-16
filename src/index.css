@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-HK: "Hanken Grotesk", sans-serif;
+    --breakpoint-xs: 25rem;
+}
